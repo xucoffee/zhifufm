@@ -1,0 +1,44 @@
+{
+  "name": "zhifufm",
+  "version": "0.0.6",
+  "description": "支付FM Node.js SDK，支持多种支付方式的集成支付解决方案。支持个人注册进行支付宝、微信收款。",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "deploy": "pnpm run build && npm publish"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xucoffee/zhifufm.git"
+  },
+  "keywords": [
+    "zhifufm",
+    "zhifu",
+    "alipay",
+    "wechat",
+    "pay",
+    "payment",
+    "payment-gateway"
+  ],
+  "author": "coffee X.",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/xucoffee/zhifufm/issues"
+  },
+  "homepage": "https://www.zhifux.com",
+  "devDependencies": {
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3",
+    "@types/node": "^24.10.1"
+  }
+}
